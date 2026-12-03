@@ -3,7 +3,7 @@
 Aplicação web desenvolvida para o Módulo II do curso Técnico em Informática para Internet (UCs: Codificação para Front-End e Interação com APIs). O sistema permite gerenciar uma coleção pessoal de livros (cadastrar, listar, filtrar, editar e excluir) consumindo uma API REST criada no mockapi.io.
 
 ## Link da API (mockapi.io)
-- **URL Base:** const API_URL = "https://6b11f0d5346a7b14ea74935d.mockapi.io/livros";
+- **URL Base:** https://6b11f0d5346a7b14ea74935d.mockapi.io/livros
 
 ## Tema e campos
 **Tema:** Coleção de Livros  
